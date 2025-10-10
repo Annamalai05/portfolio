@@ -59,14 +59,14 @@ li:hover{
   margin-top: 10px;
 }
 .home{
-    width: 90%;
+    width: 100%;
     margin-left: 10%;
     margin-top: 150px;
    display: flex; 
    position: relative;
 }
 .home img{
-  margin-left:90%;
+    margin-left:80%;
     width: 550px;
     height: 550px;
 }
