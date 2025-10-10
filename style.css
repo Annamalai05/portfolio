@@ -1,0 +1,603 @@
+body{
+    background-color:rgb(7, 2, 40);
+    opacity: 0.9;
+
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+  font-style: normal;
+  color:white;
+  margin: 0;
+  padding-top: 70px; 
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+    margin-right: 0px;
+    
+}
+
+#typing{
+  font-size: xx-large;
+
+}
+.name {
+    font-size: 70px;
+    font-weight:bolder;
+    margin: 0px;
+    padding: 1px;
+}
+li, ul {
+    display: inline;
+    color:rgb(180, 177, 200) ;
+}
+
+
+.navbar {
+    position: fixed;   
+    top: 0;            
+    right: 0;          
+    margin: 0;        
+    padding: 20px;
+    background-color: rgb(7, 2, 40); 
+    width: 100%;       
+    text-align: right; 
+    box-shadow: 0 2px 5px rgb(39, 2, 44); 
+}
+li:hover{
+    cursor: pointer;
+}
+
+.navbar li {
+    margin-right: 20px;
+    font-size: large;
+}
+.icon-social{
+  margin-left: 10px;
+  margin-top: 10px;
+}
+.home{
+    width: 90%;
+    margin-left: 10%;
+    margin-top: 150px;
+   display: flex; 
+   position: relative;
+}
+.home img{
+  margin-left:100%;
+    width: 550px;
+    height: 550px;
+}
+.home i{
+  font-size: 35px;
+ color:rgb(136, 129, 170);
+  margin-top: 3%;
+  margin-right: 10px;
+  position:static;
+}
+.home i:hover{
+  cursor: pointer;
+  color: white;
+}
+.icon-container{
+  margin-top: 7%;
+  position: absolute;
+  top: 250px;
+  color:rgb(136, 129, 170);
+  font-weight:bolder;
+  font-size: 25px;
+}
+
+
+.aboutheading{
+    text-align: center;
+    color: white;                
+    margin-top: 10%;
+    text-decoration: underline;
+    text-decoration-color: rgb(255, 10, 30);
+    text-underline-offset: 6px;
+    margin-bottom: 20px;
+}
+.about {
+  width: 50%;
+  height: auto;
+  font-size: 20px;
+  margin: 0 auto;                
+  display: flex;                
+  justify-content: center;    
+}   
+
+.about p {
+  text-align: center;
+  width: 100%;                   
+  background-color: transparent;
+  box-shadow: 0px 0px 10px rgb(79, 9, 88);
+  padding: 40px;
+  margin: 0;                     
+  border-radius: 21px;
+}
+
+.skills {
+   text-align: center;
+    margin-top: 10%;
+    color: white;                
+    text-decoration: underline;
+    text-decoration-color: rgb(255, 10, 30);
+    text-underline-offset: 6px;
+    margin-bottom: 20px;
+}
+.wholebox{
+    margin-left: 20%;
+}
+
+
+
+.box {
+    width: 190px;
+    height: 130px;
+    box-shadow: 1px 1px 4px rgb(55, 0, 62);
+    display: inline-block;
+    text-align: center;
+    margin: 15px;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+img{
+    width: 100px;         
+    height: 100px;
+
+}
+
+.box {
+    object-fit: contain; 
+    filter: brightness(1.2) contrast(1.2); 
+   
+}
+.works {
+  margin: 10% auto;
+  padding-bottom: 50px;
+  width: 90%;
+}
+
+.projectbox {
+  width: 80%;
+  display: flex;             
+  align-items: flex-start;   
+  gap: 40px;   
+  margin-left: 8%;              
+}
+
+.projectbox img {
+  width: 350px;
+  height: 280px;
+  border-radius: 7px;
+  flex-shrink: 0;            
+}
+
+.projectcontent {
+  color: white;
+  flex: 1;                   
+}
+.projectcontent p {
+  text-align: justify;
+  line-height: 1.6; 
+}
+
+
+.langu {
+  display: inline-block;
+  background-color: transparent;
+  color: white;
+  padding: 4px;
+  font-size: small;
+  border: 2px solid white;
+  outline: none;
+  box-shadow: none;
+  margin-right: 15px;
+  margin-top: 10px;
+}
+
+.works h1 {
+  text-align: center;
+  color: white;
+  text-decoration: underline;
+  text-decoration-color: rgb(255, 10, 30);
+  text-underline-offset: 6px;
+  margin-bottom: 20px;
+  padding: 40px;
+}
+
+
+ 
+.box:hover {
+  transform: scale(1.1); 
+  cursor: pointer;
+}
+
+/* icon section */
+
+ .social-section {
+
+      background: #000;      
+      padding: 2rem 0;       
+      margin-top: 3rem;      
+    }
+
+    
+    .social-menu {
+      display: flex;
+      justify-content: center;
+    }
+
+    
+    .social-btn {
+      list-style: none;
+      width: 50px;
+      height: 50px;
+      background: #fff;
+      margin: 12px;
+      border-radius: 30%;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 10px -5px rgba(255,255,255,0.1);
+      transition: all 0.3s;
+    }
+
+    /* Icon size smaller */
+    .social-btn ion-icon {
+      font-size: 24px;
+    }
+
+    .social-btn a {
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .social-btn:hover a {
+      color: #fff;
+    }
+
+    .social-menu .social-btn::before {
+      content: attr(tooltip);
+      position: absolute;
+      top: 0;
+      font-size: 0.9em;
+      font-weight: bold;
+      z-index: -1;
+      opacity: 0;
+      background: #fff;
+      padding: 10px;
+      color: #000;
+      letter-spacing: 1px;
+      transition: all 0.3s ease-out;
+    }
+
+    .social-menu .social-btn::after {
+      content: '';
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      top: 0;
+      opacity: 0;
+      background: #fff;
+      transform: rotate(45deg);
+      left: 20%;
+      z-index: -2;
+      transition: all 0.3s ease-out;
+    }
+
+    .social-menu .social-btn:hover::before {
+      top: -45px;
+      opacity: 1;
+    }
+
+    .social-btn:hover::after {
+      top: -12px;
+      opacity: 1;
+    }
+
+    /* LinkedIn */
+    .linkedin a {
+      color: #0072b1;
+    }
+    .linkedin:hover,
+    .linkedin:hover .social-btn:before,
+    .linkedin:hover .social-btn:after {
+      background: #0072b1;
+    }
+
+    /* GitHub */
+    .github a {
+      color: #333;
+    }
+    .github:hover,
+    .github:hover .social-btn:before,
+    .github:hover .social-btn:after {
+      background: #333;
+    }
+
+    /* Instagram */
+.instagram a {
+  color: #E1306C;  
+}
+
+.instagram:hover,
+.instagram:hover .social-btn:before,
+.instagram:hover .social-btn:after {
+  background: #E1306C;
+}
+
+.resume-button {
+    position: fixed;
+    bottom: 20px; 
+    right: 20px;  
+    background-color: #ff1a1a; 
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: background-color 0.3s, transform 0.2s;
+    z-index: 1000; 
+}
+
+/* Hover effect */
+.resume-button:hover {
+    background-color: #ff4d4d;
+    transform: translateY(-2px);
+}
+
+.connecttitle {
+  border-radius: 10px;
+  display: inline-block;
+  margin-right: 1px;
+  font-size: 20px;
+  padding: 3px;
+  border-radius: 8px;
+  background-color: grey;
+  color: #fff;
+  margin-bottom: 20px;
+
+
+}
+
+.connectmessage{
+  text-align: center;
+   color:rgb(180, 177, 200) ;
+   font-size: 20px;
+}
+.connectmail{
+  text-align: center;
+  font-size: 30px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+#toast {
+  position: fixed;
+  bottom: -50px;          
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  opacity: 0;
+  transition: bottom 0.5s ease, opacity 0.5s ease;
+}
+
+#toast.show {
+  bottom: 30px;           
+  opacity: 6;
+  z-index: 1;
+}
+
+
+/* For Tablets and Medium Screens */
+@media (max-width: 1024px) {
+  .name {
+    font-size: 50px;
+  }
+
+  .home {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-left: 0;
+  }
+
+  .home img {
+    width: 400px;
+    height: auto;
+    margin-left: 0;
+    margin-top: 30px;
+  }
+
+  .icon-container {
+    position: static;
+    margin-top: 20px;
+    font-size: 20px;
+  }
+
+  .about {
+    width: 80%;
+    margin-left: 10%;
+    font-size: 18px;
+  }
+
+  .wholebox {
+    margin-left: 5%;
+    text-align: center;
+  }
+
+  .box {
+    width: 150px;
+    height: 120px;
+    margin: 10px;
+  }
+
+  .works {
+    margin-left: 5%;
+    margin-right: 5%;
+    margin-bottom: 15%;
+  }
+
+
+  .projectbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    gap: 20px;
+  }
+
+  .projectbox img {
+    width: 80%;
+    height: auto;
+  }
+
+  .projectcontent {
+    width: 90%;
+    font-size: 17px;
+  }
+}
+
+/* For Mobiles */
+@media (max-width: 768px) {
+  .works {
+    margin: 40px auto;
+    padding: 0 20px 40px 20px;
+    text-align: center;
+  }
+
+  body {
+    padding-top: 60px;
+  }
+
+  .navbar {
+    text-align: center;
+    padding: 10px;
+  }
+
+  .navbar li {
+    display: block;
+    margin: 10px 0;
+    font-size: 18px;
+  }
+
+  .name {
+    font-size: 35px;
+  }
+
+  #typing {
+    font-size: 20px;
+  }
+
+  .home img {
+    width: 300px;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .icon-container {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+  .about {
+    width: 90%;
+    margin-left: 5%;
+    font-size: 16px;
+  }
+
+  .box {
+    width: 120px;
+    height: 110px;
+    margin: 8px;
+    display: inline-block;
+  }
+
+  .skills h1,
+  .aboutheading,
+  .works h1 {
+    font-size: 25px;
+    text-align: center;
+  }
+
+
+  .projectbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: justify;
+    gap: 15px;
+  }
+
+  .projectbox img {
+    width: 100%;
+    height: auto;
+  }
+
+  .projectcontent {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .social-menu {
+    flex-wrap: wrap;
+  }
+
+  .social-btn {
+    margin: 10px;
+  }
+
+  .connectmail {
+    font-size: 20px;
+    word-wrap: break-word;
+  }
+
+  .resume-button {
+    padding: 10px 15px;
+    font-size: 14px;
+    bottom: 15px;
+    right: 15px;
+  }
+}
+
+
+@media (max-width: 400px) {
+  .name {
+    font-size: 28px;
+  }
+
+  #typing {
+    font-size: 18px;
+  }
+
+  .home img {
+    width: 250px;
+  }
+
+  .box {
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+  }
+
+  .connectmail {
+    font-size: 16px;
+  }
+  .projectbox img {
+    width: 100%;
+  }
+
+  .projectcontent {
+    font-size: 14px;
+  }
+}
